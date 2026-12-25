@@ -1,0 +1,5 @@
+.env
+*.log
+crous_monitor_state.json
+__pycache__/
+.venv/
